@@ -57,7 +57,7 @@ export default function Home() {
               Start Your Journey
             </h2>
             <p className='text-xl text-gray-600 max-w-2xl mx-auto'>
-              Chat with our AI travel assistant to get recommendations, safety tips, and travel planning help. Ask
+              Chat with our AI travel assistant to get recommendations and travel planning help. Ask
               anything about your next adventure!
             </p>
           </div>
