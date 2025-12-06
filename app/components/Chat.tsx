@@ -132,9 +132,6 @@ export default function Chat() {
     <div className='flex flex-col h-[800px] w-full mx-auto bg-white rounded-2xl shadow-xl border border-gray-200 overflow-hidden'>
       <div className='bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-4'>
         <h2 className='text-xl font-semibold text-white'>Travel Assistant</h2>
-        <p className='text-sm text-purple-100'>
-          Your AI companion for safe solo travel
-        </p>
       </div>
 
       <div
